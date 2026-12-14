@@ -1,0 +1,27 @@
+name: slide_sdk
+description: Flutter SDK for Slide (slide.com.ng) audio and video meetings. Join rooms, chat, share files and screens, and use host controls on Android, iOS, web, macOS, Windows and Linux.
+version: 1.0.0-rc.1
+homepage: https://slide.com.ng
+repository: https://github.com/slideng/slide-sdk-flutter
+issue_tracker: https://github.com/slideng/slide-sdk-flutter/issues
+topics:
+  - webrtc
+  - video-call
+  - meetings
+  - conferencing
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_webrtc: ^1.0.0
+  webrtc_interface: ^1.2.0
+  socket_io_client: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0

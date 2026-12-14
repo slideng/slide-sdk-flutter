@@ -1,0 +1,12 @@
+name: slide_sdk_example
+description: Minimal Slide call screen built with slide_sdk.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_webrtc: ^1.0.0
+  slide_sdk:
+    path: ../
